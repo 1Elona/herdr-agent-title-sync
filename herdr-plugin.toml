@@ -6,24 +6,24 @@ description = "Automatically sync Herdr pane titles with coding-agent session ti
 platforms = ["linux", "macos", "windows"]
 
 [[startup]]
-command = ["node", "--no-warnings", "src/index.ts", "start-watcher"]
+command = ["/usr/bin/env", "HERDR_AGENT_TITLE_SYNC_INTERVAL_MS=5000", "/Users/elona/.nvm/versions/node/v24.16.0/bin/node", "--no-warnings", "src/index.ts", "start-watcher"]
 
 [[actions]]
 id = "start-watcher"
 title = "Start or restart the title watcher"
-command = ["node", "--no-warnings", "src/index.ts", "start-watcher"]
+command = ["/usr/bin/env", "HERDR_AGENT_TITLE_SYNC_INTERVAL_MS=5000", "/Users/elona/.nvm/versions/node/v24.16.0/bin/node", "--no-warnings", "src/index.ts", "start-watcher"]
 
 [[actions]]
 id = "stop-watcher"
 title = "Stop the title watcher"
-command = ["node", "--no-warnings", "src/index.ts", "stop-watcher"]
+command = ["/usr/bin/env", "HERDR_AGENT_TITLE_SYNC_INTERVAL_MS=5000", "/Users/elona/.nvm/versions/node/v24.16.0/bin/node", "--no-warnings", "src/index.ts", "stop-watcher"]
 
 [[actions]]
 id = "sync-all"
 title = "Sync all agent pane titles"
-command = ["node", "--no-warnings", "src/index.ts", "sync-all"]
+command = ["/usr/bin/env", "HERDR_AGENT_TITLE_SYNC_INTERVAL_MS=5000", "/Users/elona/.nvm/versions/node/v24.16.0/bin/node", "--no-warnings", "src/index.ts", "sync-all"]
 
 [[actions]]
 id = "install-integrations"
 title = "Install required agent integrations"
-command = ["node", "--no-warnings", "src/index.ts", "install-integrations"]
+command = ["/usr/bin/env", "HERDR_AGENT_TITLE_SYNC_INTERVAL_MS=5000", "/Users/elona/.nvm/versions/node/v24.16.0/bin/node", "--no-warnings", "src/index.ts", "install-integrations"]
